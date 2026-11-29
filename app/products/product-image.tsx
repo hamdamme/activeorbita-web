@@ -1,7 +1,7 @@
 import Image from "next/image";
 import type { Product } from "@/app/data/products";
 
-export default function ProductImage({ product, priority = false }: { product: Product; priority?: boolean }) {
+export default function ProductImage({ product, priority = false, catalog = false }: { product: Product; priority?: boolean; catalog?: boolean }) {
   const fallback = product.category === "Motor Oil & Transmission Fluids"
     ? "/images/products/motor-oil.png"
     : product.category === "Auto Parts"
@@ -9,13 +9,13 @@ export default function ProductImage({ product, priority = false }: { product: P
     : "/images/products/general-merchandise.png";
 
   return (
-    <div className="relative aspect-square overflow-hidden rounded-2xl border border-gray-100 bg-white">
+    <div className={catalog ? "relative aspect-[4/3] overflow-hidden border-b border-neutral-100 bg-white" : "relative aspect-square overflow-hidden rounded-2xl border border-gray-100 bg-white"}>
       <Image
         src={product.image || fallback}
         alt={product.imageCaption ? `${product.name} — representative photo` : product.name}
         fill
         sizes="(max-width: 639px) 100vw, (max-width: 1023px) 50vw, 33vw"
-        className="object-contain p-6 transition duration-300 group-hover:scale-105"
+        className={catalog ? "object-contain px-6 pb-10 pt-5" : "object-contain p-6 transition duration-300 group-hover:scale-105"}
         preload={priority}
       />
       {product.imageCaption && (

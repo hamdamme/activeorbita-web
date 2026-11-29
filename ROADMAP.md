@@ -8,9 +8,9 @@ Completion reflects the tracked refresh scope, not all future development.
 | --- | --- |
 | Purpose | Wholesale product discovery and quote inquiries |
 | Objectives | Apply the approved visual direction and improve product-photo clarity |
-| In scope | Homepage, navigation accents, verified image upgrades, responsive verification |
+| In scope | Homepage, neutral styling, product photos, catalog browsing, product cards and quote selection |
 | Out of scope | Hosting migration, paid services, checkout, inventory claims |
-| Last updated | 2026-11-23 |
+| Last updated | 2026-11-29 |
 
 Existing accomplishments include the product catalog, quote basket, contact form, company logo and favicon. This plan preserves those features.
 
@@ -26,17 +26,26 @@ Existing accomplishments include the product catalog, quote basket, contact form
 
 - [x] Review and merge the feature pull request, then verify production deployment — Completed. PR #1 merged; production homepage and all three replacement images verified.
 
-### Phase 3: Neutral professional styling — In Progress
+### Phase 3: Neutral professional styling — Completed
 
 - [x] Replace blue interface accents and tinted backgrounds with a neutral palette; verify desktop/mobile layout, lint and build — Completed. White backgrounds, charcoal controls, neutral borders, and preserved logo.
-- [ ] Merge and verify production delivery of the neutral styling — Planned; explicitly authorized.
+- [x] Merge and verify production delivery of the neutral styling — Completed. PR #2 merged and production verified.
+
+### Phase 4: Catalog and product cards — In Progress
+
+- [x] Bring category choices above products and make secondary filters compact and category-aware — Completed.
+- [x] Standardize product cards with direct quote-list actions and explicit package selection — Completed.
+- [ ] Verify filtering, quote contents, responsive layout, lint and build; publish a reviewable pull request — In Progress. All 14 tests, scoped lint and production build passed. Browser checks confirmed category resets, pagination, empty results, required package selection, quote contents and mobile layout.
+- [ ] Owner review, merge and authorized production delivery — Planned.
 
 ## Progress Summary
 
-5/6 tasks (83%); phase 3/3; 2 completed phases; 1 phase remaining.
-Estimated remaining development: 1 session. Merge and deployment of this correction are authorized.
+8/10 tasks (80%); phase 4/4; 3 completed phases; 1 phase remaining.
+Estimated remaining development: ~1 session, plus owner review. Catalog improvements are authorized; production release awaits approval.
 
 ## Scope Evolution
+
+The catalog follow-up adds four tasks: category-first navigation, consistent cards, direct quote selection, and verification/release. Completed homepage and neutral-palette work remains preserved.
 
 The neutral styling follow-up replaces interface blue with white, charcoal and subtle gray while retaining the logo and product imagery. The original homepage refresh remains completed. Image work prioritizes featured items: Everest diesel oil, brake drums and radiators have higher-resolution originals; Crest's source provides no extra resolution, and Mobil's source download returns HTTP 403.
 
@@ -46,4 +55,4 @@ Responsive and build verification passed. The owner reviews and merges pull requ
 
 ## Next Milestone
 
-A reviewed homepage refresh with working catalog and quote links, verified desktop/mobile layout and a successful production build.
+A reviewed catalog refresh with working filters, correct quote items and packages, and verified desktop/mobile layout.
