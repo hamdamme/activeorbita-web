@@ -38,12 +38,22 @@ Existing accomplishments include the product catalog, quote basket, contact form
 - [x] Verify filtering, quote contents, responsive layout, lint and build; publish a reviewable pull request — Completed. PR #3 is open for review. All 14 tests, scoped lint and production build passed. Browser checks confirmed category resets, pagination, empty results, required package selection, quote contents and mobile layout.
 - [ ] Owner review, merge and authorized production delivery — Planned.
 
+### Phase 5: Policies and business location — In Progress
+
+- [x] Add privacy, cookie and site-terms pages grounded in current website behavior — Completed.
+- [x] Add business address, square optional Google Map, footer links and form privacy notice — Completed.
+- [x] Verify policy navigation, map behavior, mobile layout, lint and build; update the review request — Completed. All 14 tests, scoped lint and production build passed. Browser checks confirmed policy navigation, map load/unload, square dimensions and mobile fit. Included in PR #3.
+- [ ] Owner confirms business practices and policy wording before authorized production release — Planned.
+
 ## Progress Summary
 
-9/10 tasks (90%); phase 4/4; 3 completed phases; 1 phase remaining.
+12/14 tasks (86%); phase 5/5; 3 completed phases; 2 phases remaining.
 Estimated remaining development: ~1 session, plus owner review. Catalog improvements are authorized; production release awaits approval.
 
 ## Scope Evolution
+
+The policy and location follow-up adds four tasks. The public address is provided by the owner. Policies describe the actual website implementation; retention practices and legal wording need owner confirmation before publication. No paid services or sales-policy commitments are introduced.
+
 
 The catalog follow-up adds four tasks: category-first navigation, consistent cards, direct quote selection, and verification/release. Completed homepage and neutral-palette work remains preserved.
 
@@ -55,4 +65,4 @@ Responsive and build verification passed. The owner reviews and merges pull requ
 
 ## Next Milestone
 
-A reviewed catalog refresh with working filters, correct quote items and packages, and verified desktop/mobile layout.
+Owner review of PR #3, including the catalog refresh, policies and business location; confirm policy wording and authorize production delivery.

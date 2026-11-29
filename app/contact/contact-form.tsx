@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import LocationMap from "./location-map";
 import { FormEvent, useRef, useState } from "react";
 
 export default function ContactForm({ initialMessage, basketInquiry = false }: { initialMessage: string; basketInquiry?: boolean }) {
@@ -84,8 +85,8 @@ export default function ContactForm({ initialMessage, basketInquiry = false }: {
 
   return (
     <main className="bg-white text-gray-900">
-      <section className="border-b border-gray-200 bg-gradient-to-b from-gray-50 to-white">
-        <div className="mx-auto max-w-7xl px-6 py-20 lg:px-10 lg:py-24">
+      <section className="border-b border-gray-200 bg-white">
+        <div className="mx-auto max-w-7xl px-6 py-12 lg:px-10 lg:py-16">
           <div className="max-w-3xl">
             <p className="text-sm font-semibold uppercase tracking-[0.25em] text-gray-500">
               Contact
@@ -101,8 +102,8 @@ export default function ContactForm({ initialMessage, basketInquiry = false }: {
         </div>
       </section>
 
-      <section className="mx-auto max-w-7xl px-6 py-20 lg:px-10">
-        <div className="grid gap-8 lg:grid-cols-2">
+      <section className="mx-auto max-w-7xl px-6 py-12 lg:px-10">
+        <div className="grid items-start gap-8 lg:grid-cols-2">
           <div className="rounded-[2rem] border border-gray-200 bg-white p-8 shadow-sm">
             <h2 className="text-2xl font-semibold">Business Information</h2>
 
@@ -149,6 +150,7 @@ export default function ContactForm({ initialMessage, basketInquiry = false }: {
                 </span>
               </div>
             </div>
+            <LocationMap />
           </div>
 
           <div className="rounded-[2rem] border border-gray-200 bg-white p-8 shadow-sm">
@@ -242,6 +244,8 @@ export default function ContactForm({ initialMessage, basketInquiry = false }: {
                   required
                 />
               </div>
+
+              <p className="text-sm leading-6 text-gray-600">We use these details to respond to your inquiry. Please avoid sending payment details or sensitive personal information. Read our <Link href="/privacy" className="underline underline-offset-4">Privacy Policy</Link> and <Link href="/terms" className="underline underline-offset-4">Site Terms</Link>.</p>
 
               <button
                 type="submit"
