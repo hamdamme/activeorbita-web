@@ -19,13 +19,13 @@ export default async function CategoryPage({ params }: { params: Promise<{ categ
   return (
     <main className="bg-white">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: serializeStructuredData(breadcrumbStructuredData([{ name: "Home", path: "/" }, { name: "Products", path: "/products" }, { name: categoryProducts[0].category, path: `/products/category/${category}` }])) }} />
-      <div className="mx-auto max-w-7xl px-6 py-16 lg:px-10">
-        <Link href="/products" className="text-sm text-gray-600 underline underline-offset-4">Back to Categories</Link>
-        <div className="mb-10 mt-8 border-b border-gray-200 pb-6">
-          <h1 className="text-4xl font-semibold text-gray-900">{categoryProducts[0].category}</h1>
-          <p className="mt-3 text-gray-600">Find products by brand, product type or name. Contact us for quantities and wholesale pricing.</p>
+      <div className="mx-auto max-w-7xl px-6 py-10 lg:px-10">
+        <Link href="/products" className="text-sm text-neutral-600 underline underline-offset-4">All products</Link>
+        <div className="mb-7 mt-6">
+          <h1 className="text-3xl font-semibold tracking-tight sm:text-4xl text-neutral-900">{categoryProducts[0].category}</h1>
+          <p className="mt-3 text-neutral-600">Find products by brand, product type or name. Contact us for quantities and wholesale pricing.</p>
         </div>
-        <ProductCatalog products={categoryProducts} />
+        <section aria-label={`${categoryProducts[0].category} products`}><h2 className="sr-only">Find a product</h2><ProductCatalog products={categoryProducts} /></section>
       </div>
     </main>
   );

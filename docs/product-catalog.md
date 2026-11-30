@@ -28,10 +28,16 @@ Product pages include application-specific fitment instructions. Direct contact 
 
 ## Homepage and image refresh — 2026-11-23
 
-The homepage now uses brand-blue accents, a product-photo hero, and visual category cards before featured products. Existing navigation, quote basket and inquiry routes remain available.
+The homepage uses a neutral white and charcoal interface, a product-photo hero, and visual category cards before featured products. Existing navigation, quote basket and inquiry routes remain available.
 
 Higher-resolution source files now serve the Everest Advanced CK-4 15W-40 listing (871 × 1080, previously 726 × 900) and brake drum and radiator listings (1500 × 1500, previously 900 × 900). Original source files are preserved, with responsive delivery through Next.js Image. The prior WebP files remain available. These photos remain representative; the Everest jug does not depict the pail or drum options. Manufacturer reference imagery does not establish stock or commercial reuse permission.
 
 Crest Cavity Protection's source remains 640 × 640, so downloading it again would not add detail. Mobil's recorded original image endpoint returned HTTP 403; its existing family photo remains labeled representative. Further replacements require a verified clearer source or supplier photography.
 
 Seat-cover sources are already at their original 520 × 867 resolution. The brake-shoe source now returns only 200 × 150, so the existing photo was retained instead of downgrading it.
+
+## Catalog browsing and quote cards
+
+Category choices appear above the catalog. Search and brand selection remain visible; additional product-type and oil-viscosity filters expand on demand. Switching categories clears incompatible filters while preserving the search. Results load 24 at a time.
+
+Cards add one unit directly to the quote list. Listings with package choices require an explicit selection and add one of that package. Customers adjust quantities in the quote list before requesting a quote. Product details, representative-image labels and supplier-confirmation requirements remain available.

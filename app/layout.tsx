@@ -4,6 +4,7 @@ import { siteUrl, siteName, siteDescription } from "@/lib/seo";
 import Link from "next/link";
 import CompanyLogo from "./company-logo";
 import SiteHeader from "./site-header";
+import { businessAddress } from "@/lib/business";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
@@ -32,6 +33,7 @@ export default function RootLayout({
                 <p className="mt-2 text-sm text-gray-600">
                   Wholesale motor oils, automotive products, and personal care essentials.
                 </p>
+                <address className="mt-3 text-sm not-italic leading-6 text-gray-600">{businessAddress}</address>
                 <a
                   href="tel:+17738828507"
                   className="mt-3 inline-block rounded text-sm font-medium text-gray-700 underline-offset-4 transition hover:text-black hover:underline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-gray-900"
@@ -51,6 +53,11 @@ export default function RootLayout({
                 © {new Date().getFullYear()} Active Orbit INC. All rights reserved.
               </div>
             </div>
+            <nav aria-label="Legal information" className="mx-auto flex max-w-7xl flex-wrap gap-x-6 border-t border-neutral-100 px-6 py-4 text-sm text-neutral-600 lg:px-10">
+              <Link href="/privacy" className="inline-flex min-h-11 items-center hover:underline">Privacy Policy</Link>
+              <Link href="/cookies" className="inline-flex min-h-11 items-center hover:underline">Cookie Policy</Link>
+              <Link href="/terms" className="inline-flex min-h-11 items-center hover:underline">Site Terms</Link>
+            </nav>
           </footer>
         </div>
       </body>

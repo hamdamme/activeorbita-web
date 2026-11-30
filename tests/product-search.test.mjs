@@ -23,3 +23,31 @@ test('search requires every word and accepts empty searches', () => {
   assert.ok(products.every(p => !matchesProductSearch(p, 'nonexistent-product-987xyz')));
   assert.ok(products.some(p => matchesProductSearch(p, 'crest')));
 });
+
+test('switching from diesel filters to personal care clears incompatible facets but keeps the query', async () => {
+  const { updateCatalogFilters, emptyCatalogFilters, filterCatalog, catalogOptions } = await import('../lib/product-search.ts');
+  const diesel = { ...emptyCatalogFilters, category: 'Motor Oil & Transmission Fluids', brand: 'Shell', viscosity: '15W-40', subcategory: 'Diesel Engine Oils', search: 'crest' };
+  const next = updateCatalogFilters(diesel, 'category', 'General Merchandise');
+  assert.equal(next.search, 'crest');
+  assert.equal(next.brand, '');
+  assert.equal(next.viscosity, '');
+  assert.equal(next.subcategory, '');
+  assert.ok(filterCatalog(products, next).length > 0);
+  assert.ok(filterCatalog(products, next).every(p => p.brand === 'Crest'));
+  const options = catalogOptions(products, next.category);
+  assert.deepEqual(options.viscosities, []);
+  assert.ok(!options.brands.includes('Shell'));
+});
+
+test('catalog combines brand, oil grade and package search and can be reset', async () => {
+  const { emptyCatalogFilters, filterCatalog, updateCatalogFilters } = await import('../lib/product-search.ts');
+  let filters = updateCatalogFilters(emptyCatalogFilters, 'category', 'Motor Oil & Transmission Fluids');
+  filters = updateCatalogFilters(filters, 'brand', 'Shell');
+  filters = updateCatalogFilters(filters, 'viscosity', '15W-40');
+  filters = updateCatalogFilters(filters, 'search', 'pail');
+  const matches = filterCatalog(products, filters);
+  assert.ok(matches.length > 0);
+  assert.ok(matches.every(p => p.brand === 'Shell' && p.viscosity === '15W-40' && p.packages.some(pack => /pail/i.test(pack.label))));
+  assert.equal(filterCatalog(products, emptyCatalogFilters).length, products.length);
+  assert.equal(filterCatalog(products, { ...emptyCatalogFilters, search: 'nonexistent-product-987xyz' }).length, 0);
+});
