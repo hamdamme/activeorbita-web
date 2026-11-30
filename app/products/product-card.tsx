@@ -14,12 +14,12 @@ export default function ProductCard({ product, ready }: { product: Product; read
 
   return (
     <article className="flex h-full flex-col overflow-hidden rounded-xl border border-neutral-200 bg-white">
-      <Link href={detailUrl} aria-label={`View ${product.name}`} className="block focus-visible:outline-2 focus-visible:outline-offset-[-3px] focus-visible:outline-neutral-900">
+      <Link href={detailUrl} aria-label={`View ${product.name}`} className="block focus-visible:outline-2 focus-visible:outline-offset-[-3px] focus-visible:outline-primary">
         <ProductImage product={product} catalog />
       </Link>
       <div className="flex flex-1 flex-col p-5">
         <p className="text-xs font-medium uppercase tracking-wide text-neutral-500">{product.brand || product.subcategory}</p>
-        <h3 className="mt-2 text-base font-semibold leading-6 text-neutral-900"><Link href={detailUrl} className="hover:underline">{product.name}</Link></h3>
+        <h3 className="mt-2 text-base font-semibold leading-6 text-primary"><Link href={detailUrl} className="hover:underline">{product.name}</Link></h3>
         <p className="mt-2 text-sm leading-6 text-neutral-600">{product.shortDescription}</p>
         {product.sku && <p className="mt-3 text-xs text-neutral-500">SKU: {product.sku}</p>}
         <form className="mt-auto pt-5" onSubmit={(event) => {
@@ -30,13 +30,13 @@ export default function ProductCard({ product, ready }: { product: Product; read
         }}>
           {hasPackages && <label className="mb-3 block text-xs font-medium text-neutral-700">
             Package<span className="sr-only"> for {product.name}</span>
-            <select required value={packageId} onChange={(event) => { setPackageId(event.target.value); setFeedback(""); }} className="mt-2 block min-h-11 w-full rounded-lg border border-neutral-300 bg-white px-3 py-2 text-base focus-visible:outline-2 focus-visible:outline-neutral-900 sm:text-sm">
+            <select required value={packageId} onChange={(event) => { setPackageId(event.target.value); setFeedback(""); }} className="mt-2 block min-h-11 w-full rounded-lg border border-neutral-300 bg-white px-3 py-2 text-base focus-visible:outline-2 focus-visible:outline-primary sm:text-sm">
               <option value="">Choose package</option>
               {product.packages?.map((option) => <option key={option.id} value={option.id}>{option.label}</option>)}
             </select>
           </label>}
           <div className="flex items-center gap-3">
-            <button type="submit" disabled={!ready} aria-label={`Add ${product.name} to quote`} className="min-h-11 flex-1 rounded-lg bg-neutral-900 px-3 py-2.5 text-sm font-medium text-white transition hover:bg-neutral-700 disabled:opacity-50">Add to quote</button>
+            <button type="submit" disabled={!ready} aria-label={`Add ${product.name} to quote`} className="min-h-11 flex-1 rounded-lg bg-primary px-3 py-2.5 text-sm font-medium text-white transition hover:bg-secondary disabled:opacity-50">Add to quote</button>
             <Link href={detailUrl} aria-label={`Details for ${product.name}`} className="inline-flex min-h-11 items-center rounded px-1 text-sm font-medium text-neutral-700 underline-offset-4 hover:underline">Details</Link>
           </div>
           <p role="status" className="mt-3 min-h-5 text-xs leading-5 text-neutral-600">{feedback}</p>

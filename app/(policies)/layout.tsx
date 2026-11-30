@@ -8,6 +8,6 @@ export default function PolicyLayout({ children }: { children: ReactNode }) {
       <Link href="/cookies" className="inline-flex min-h-11 items-center underline underline-offset-4">Cookie Policy</Link>
       <Link href="/terms" className="inline-flex min-h-11 items-center underline underline-offset-4">Site Terms</Link>
     </nav>
-    <article className="text-base leading-7 text-neutral-600 [&_h1]:text-3xl [&_h1]:font-semibold [&_h1]:tracking-tight [&_h1]:text-neutral-900 [&_h2]:mt-9 [&_h2]:text-xl [&_h2]:font-semibold [&_h2]:text-neutral-900 [&_p]:mt-4 [&_a]:underline [&_a]:underline-offset-4 [&_ul]:mt-4 [&_ul]:list-disc [&_ul]:space-y-2 [&_ul]:pl-6">{children}</article>
+    <article className="text-base leading-7 text-neutral-600 [&_h1]:text-3xl [&_h1]:font-semibold [&_h1]:tracking-tight [&_h1]:text-primary [&_h2]:mt-9 [&_h2]:text-xl [&_h2]:font-semibold [&_h2]:text-primary [&_p]:mt-4 [&_a]:underline [&_a]:underline-offset-4 [&_ul]:mt-4 [&_ul]:list-disc [&_ul]:space-y-2 [&_ul]:pl-6">{children}</article>
   </main>;
 }

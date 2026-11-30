@@ -18,7 +18,7 @@ export default function QuoteBasket({ catalog }: { catalog: QuoteProduct[] }) {
     <Link href="/products" className="text-sm underline underline-offset-4">Continue browsing</Link>
     <h1 className="mt-6 text-4xl font-semibold">Your quote list</h1>
     <p className="mt-4 text-gray-600">Review products and quantities before requesting one quote. Pricing and availability are confirmed by our team.</p>
-    {!ready ? <p role="status" className="mt-8">Loading your quote list…</p> : !items.length ? <div className="mt-8 rounded-2xl border border-gray-200 p-8"><h2 className="text-xl font-semibold">Your list is empty</h2><p className="mt-3 text-gray-600">Open a product, select its quantity and add it to your quote list.</p><Link href="/products" className="mt-6 inline-block rounded-full bg-gray-900 px-6 py-3 text-white">Browse Products</Link></div> : <>
+    {!ready ? <p role="status" className="mt-8">Loading your quote list…</p> : !items.length ? <div className="mt-8 rounded-2xl border border-gray-200 p-8"><h2 className="text-xl font-semibold">Your list is empty</h2><p className="mt-3 text-gray-600">Open a product, select its quantity and add it to your quote list.</p><Link href="/products" className="mt-6 inline-block rounded-full bg-primary px-6 py-3 text-white">Browse Products</Link></div> : <>
       {!persistent && <p role="status" className="mt-6 text-amber-800">Browser storage is unavailable. Your list will last only until this page is reloaded.</p>}
       <ul className="mt-8 divide-y divide-gray-200 rounded-2xl border border-gray-200 px-5 sm:px-8">
         {items.map((item) => {
@@ -31,7 +31,7 @@ export default function QuoteBasket({ catalog }: { catalog: QuoteProduct[] }) {
         })}
       </ul>
       <p className="mt-5 text-sm text-gray-500">Quantities refer to the selected package, individual units or cases. This is a quote request, not a purchase.</p>
-      {resolved.length === items.length ? <Link href="/contact?basket=1" className="mt-6 inline-block rounded-full bg-gray-900 px-6 py-3 font-medium text-white hover:bg-gray-700">Request quote for {items.length} {items.length === 1 ? "item" : "items"}</Link> : <p role="status" className="mt-6 text-amber-800">Remove unavailable items before requesting your quote.</p>}
+      {resolved.length === items.length ? <Link href="/contact?basket=1" className="mt-6 inline-block rounded-full bg-primary px-6 py-3 font-medium text-white hover:bg-secondary">Request quote for {items.length} {items.length === 1 ? "item" : "items"}</Link> : <p role="status" className="mt-6 text-amber-800">Remove unavailable items before requesting your quote.</p>}
     </>}
   </main>;
 }

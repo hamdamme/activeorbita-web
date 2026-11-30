@@ -21,7 +21,7 @@ export default function RootLayout({
     <html lang="en">
       <body className="bg-white text-gray-900 antialiased">
         <div className="min-h-screen">
-          <a href="#main-content" className="sr-only fixed left-4 top-4 z-[100] rounded-lg bg-gray-900 px-5 py-3 text-white focus:not-sr-only focus:fixed focus:left-4 focus:top-4">Skip to content</a>
+          <a href="#main-content" className="sr-only fixed left-4 top-4 z-[100] rounded-lg bg-primary px-5 py-3 text-white focus:not-sr-only focus:fixed focus:left-4 focus:top-4">Skip to content</a>
           <SiteHeader />
 
           <div id="main-content" tabIndex={-1} className="scroll-mt-24 outline-none">{children}</div>

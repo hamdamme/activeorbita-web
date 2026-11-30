@@ -10,7 +10,7 @@ export default function ProductsPage() {
       <div className="mx-auto max-w-7xl px-6 py-10 lg:px-10">
         {/* Header */}
         <div className="mb-8">
-          <h1 className="text-3xl font-semibold tracking-tight text-neutral-900 sm:text-4xl">
+          <h1 className="text-3xl font-semibold tracking-tight text-primary sm:text-4xl">
             Wholesale Product Catalog
           </h1>
 

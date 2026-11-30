@@ -250,7 +250,7 @@ export default function ContactForm({ initialMessage, basketInquiry = false }: {
               <button
                 type="submit"
                 disabled={status.type === "loading"}
-                className="rounded-full bg-gray-900 px-6 py-3 text-sm font-medium text-white transition hover:bg-gray-700 disabled:cursor-not-allowed disabled:opacity-60"
+                className="rounded-full bg-primary px-6 py-3 text-sm font-medium text-white transition hover:bg-secondary disabled:cursor-not-allowed disabled:opacity-60"
               >
                 {status.type === "loading" ? "Sending..." : "Submit Inquiry"}
               </button>
