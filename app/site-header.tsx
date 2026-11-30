@@ -31,7 +31,7 @@ function HeaderNavigation({ pathname }: { pathname: string }) {
         href={href}
         aria-current={pathname === href ? "page" : href !== "/" && pathname.startsWith(`${href}/`) ? "location" : undefined}
         onClick={() => setOpen(false)}
-        className="min-h-11 rounded px-2 py-3 transition aria-[current]:bg-neutral-100 aria-[current]:text-neutral-900 hover:text-neutral-900 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-neutral-900"
+        className="min-h-11 rounded-lg px-4 py-3 transition aria-[current]:bg-white aria-[current]:text-neutral-900 aria-[current]:shadow-sm hover:bg-white/70 hover:text-neutral-900 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-neutral-900"
       >
         {label}
       </Link>
@@ -48,13 +48,13 @@ function HeaderNavigation({ pathname }: { pathname: string }) {
         }
       }}
     >
-      <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-2 px-4 py-3 sm:px-6 lg:px-10">
+      <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-2 px-3 py-3 sm:px-6 lg:px-10">
         <Link href="/" aria-label="Active Orbit Inc home" title="Active Orbit Inc" onClick={() => setOpen(false)} className="inline-flex shrink-0 items-center gap-2 rounded focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-neutral-900">
-          <CompanyLogo priority />
-          <span className="max-w-20 text-sm font-semibold leading-tight sm:max-w-none sm:text-base">Active Orbit Inc</span>
+          <CompanyLogo priority large />
+          <span className="max-w-16 text-base font-semibold leading-tight tracking-tight sm:max-w-none sm:text-xl">Active Orbit Inc</span>
         </Link>
 
-        <nav aria-label="Main navigation" className="hidden items-center gap-4 text-sm font-medium text-neutral-700 lg:flex">
+        <nav aria-label="Main navigation" className="hidden items-center gap-1 rounded-xl border border-neutral-200 bg-neutral-100 p-1 text-sm font-medium text-neutral-600 lg:flex">
           {navigationLinks()}
         </nav>
 
@@ -77,7 +77,7 @@ function HeaderNavigation({ pathname }: { pathname: string }) {
         </div>
 
         <nav id="mobile-navigation" aria-label="Mobile navigation" hidden={!open} className="max-h-[calc(100dvh-5rem)] w-full overflow-y-auto border-t border-neutral-200 pt-4 text-sm font-medium text-neutral-700 lg:hidden">
-          <div className="flex flex-col gap-2">
+          <div className="flex flex-col gap-2 rounded-xl border border-neutral-200 bg-neutral-100 p-2">
             {navigationLinks()}
             <Link href="/contact" onClick={() => setOpen(false)} className="mt-2 self-start rounded-lg bg-neutral-900 px-5 py-3 text-white transition hover:bg-neutral-800">
               Request a Quote
