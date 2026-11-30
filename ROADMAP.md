@@ -10,7 +10,7 @@ Completion reflects the tracked refresh scope, not all future development.
 | Objectives | Apply the approved visual direction and improve product-photo clarity |
 | In scope | Homepage, neutral styling, product photos, catalog browsing, product cards and quote selection |
 | Out of scope | Hosting migration, paid services, checkout, inventory claims |
-| Last updated | 2026-11-29 |
+| Last updated | 2026-11-30 |
 
 Existing accomplishments include the product catalog, quote basket, contact form, company logo and favicon. This plan preserves those features.
 
@@ -47,13 +47,13 @@ Existing accomplishments include the product catalog, quote basket, contact form
 
 ### Phase 6: Header refinement — In Progress
 
-- [x] Enlarge header branding and add a neutral navigation background; verify desktop and mobile layout — Completed. Scoped lint and production build passed; checked 320px mobile, 1024px tablet and desktop, including menu dismissal.
+- [x] Enlarge header branding and add separate neutral navigation buttons; verify desktop and mobile layout — Completed. Shortened header name to Active Orbit; full legal name remains elsewhere. Preview uses owner-selected primary #0B2545 and secondary #3E6A8A with layered blue-tinted homepage backgrounds, a secondary-blue brand strip and stronger category cards. Brand names retain the compact row layout. Scoped lint and production build passed; checked 320px mobile, 1024px tablet and desktop, including menu dismissal.
 - [ ] Owner review, merge and production verification — Planned.
 
 ## Progress Summary
 
 15/16 tasks (94%); phase 6/6; 5 completed phases; 1 phase remaining.
-Estimated remaining development: ~1 session, plus owner review. Header refinement is authorized; release awaits owner review.
+Estimated remaining development: ~1 session, plus owner review. Design and deployment are approved; production awaits owner merge of the palette follow-up.
 
 ## Scope Evolution
 
@@ -70,4 +70,4 @@ Responsive and build verification passed. The owner reviews and merges pull requ
 
 ## Next Milestone
 
-Review and release the larger header branding and neutral navigation styling.
+Owner merge of the approved blue palette release, followed by production verification.

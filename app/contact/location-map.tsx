@@ -15,7 +15,7 @@ export default function LocationMap() {
           <div className="absolute inset-0 flex flex-col items-center justify-center p-6 text-center">
             <p className="text-base font-semibold">Find Active Orbit Inc</p>
             <p className="mt-3 max-w-xs text-sm leading-6 text-neutral-600">Loading the map connects to Google, which may receive your IP address and use cookies.</p>
-            <button type="button" onClick={() => setLoaded(true)} className="mt-5 min-h-11 rounded-lg bg-neutral-900 px-5 py-3 text-sm font-medium text-white hover:bg-neutral-700">Load Google Map</button>
+            <button type="button" onClick={() => setLoaded(true)} className="mt-5 min-h-11 rounded-lg bg-primary px-5 py-3 text-sm font-medium text-white hover:bg-secondary">Load Google Map</button>
             <Link href="/cookies" className="mt-3 inline-flex min-h-11 items-center text-sm underline underline-offset-4">About map cookies</Link>
           </div>
         )}

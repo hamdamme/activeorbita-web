@@ -33,7 +33,7 @@ export default function ProductOrder({ product }: { product: Product }) {
                   onChange={() => setPackageId(option.id)}
                   className="peer sr-only"
                 />
-                <span className="inline-flex rounded-xl border border-gray-300 px-4 py-3 text-sm transition peer-checked:border-gray-900 peer-checked:bg-gray-900 peer-checked:text-white peer-focus-visible:outline-2 peer-focus-visible:outline-offset-4 peer-focus-visible:outline-gray-900">
+                <span className="inline-flex rounded-xl border border-gray-300 px-4 py-3 text-sm transition peer-checked:border-gray-900 peer-checked:bg-primary peer-checked:text-white peer-focus-visible:outline-2 peer-focus-visible:outline-offset-4 peer-focus-visible:outline-gray-900">
                   {option.label}
                 </span>
               </label>
@@ -56,14 +56,14 @@ export default function ProductOrder({ product }: { product: Product }) {
             <input type="number" min={1} max={maxQuantity} step={1} required value={quantity} onChange={(event) => { setQuantity(event.target.value); setFeedback(""); }} className="mt-2 block w-24 rounded-xl border border-gray-300 px-3 py-3" />
           </label>
           {selected ? <p className="pb-3 text-sm text-gray-600">of the selected package</p> : <label className="text-sm font-medium">Order unit<select value={unit} onChange={(event) => setUnit(event.target.value as QuoteItem["unit"])} className="mt-2 block rounded-xl border border-gray-300 bg-white px-3 py-3"><option value="units">Individual units</option><option value="cases">Cases</option></select></label>}
-          <button type="submit" disabled={!ready} className="rounded-full bg-gray-900 px-5 py-3 text-sm font-medium text-white hover:bg-gray-700 disabled:opacity-50">Add to Quote List</button>
+          <button type="submit" disabled={!ready} className="rounded-full bg-primary px-5 py-3 text-sm font-medium text-white hover:bg-secondary disabled:opacity-50">Add to Quote List</button>
         </div>
         <p className="mt-3 text-xs text-gray-500">Collect multiple products, then request one quote. Case quantities and availability are confirmed by our team.</p>
         <p role="status" className="mt-3 text-sm">{feedback}</p>
         <Link href="/quote" className="mt-2 inline-block text-sm font-medium underline underline-offset-4">Review quote list →</Link>
       </form>
       <div className="mt-6 flex flex-wrap gap-4">
-        <Link href={`/contact?${query}`} className="rounded-full bg-gray-900 px-6 py-3 text-sm font-medium text-white transition hover:bg-gray-700">
+        <Link href={`/contact?${query}`} className="rounded-full bg-primary px-6 py-3 text-sm font-medium text-white transition hover:bg-secondary">
           Ask About This Product
         </Link>
         <a href={`https://wa.me/17738828507?text=${encodeURIComponent(getInquiryMessage(product, packageId))}`} target="_blank" rel="noopener noreferrer" className="rounded-full border border-green-700 px-6 py-3 text-sm font-medium text-green-700 transition hover:bg-green-700 hover:text-white">

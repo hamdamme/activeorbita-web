@@ -22,7 +22,7 @@ export default async function CategoryPage({ params }: { params: Promise<{ categ
       <div className="mx-auto max-w-7xl px-6 py-10 lg:px-10">
         <Link href="/products" className="text-sm text-neutral-600 underline underline-offset-4">All products</Link>
         <div className="mb-7 mt-6">
-          <h1 className="text-3xl font-semibold tracking-tight sm:text-4xl text-neutral-900">{categoryProducts[0].category}</h1>
+          <h1 className="text-3xl font-semibold tracking-tight sm:text-4xl text-primary">{categoryProducts[0].category}</h1>
           <p className="mt-3 text-neutral-600">Find products by brand, product type or name. Contact us for quantities and wholesale pricing.</p>
         </div>
         <section aria-label={`${categoryProducts[0].category} products`}><h2 className="sr-only">Find a product</h2><ProductCatalog products={categoryProducts} /></section>

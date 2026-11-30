@@ -37,8 +37,8 @@ export default function ProductCatalog({ products }: { products: Product[] }) {
     setLimit(pageSize);
   }
 
-  const fieldClass = "mt-2 block min-h-11 w-full rounded-lg border border-neutral-300 bg-white px-3 py-2.5 text-base text-neutral-900 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-neutral-900 sm:text-sm";
-  const categoryClass = "min-h-11 rounded-lg border border-neutral-200 px-4 py-2.5 text-sm font-medium text-neutral-700 transition hover:border-neutral-500 aria-pressed:border-neutral-900 aria-pressed:bg-neutral-900 aria-pressed:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-neutral-900";
+  const fieldClass = "mt-2 block min-h-11 w-full rounded-lg border border-neutral-300 bg-white px-3 py-2.5 text-base text-primary focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary sm:text-sm";
+  const categoryClass = "min-h-11 rounded-lg border border-neutral-200 px-4 py-2.5 text-sm font-medium text-neutral-700 transition hover:border-neutral-500 aria-pressed:border-primary aria-pressed:bg-primary aria-pressed:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary";
 
   return (
     <>
@@ -92,7 +92,7 @@ export default function ProductCatalog({ products }: { products: Product[] }) {
         <div className="rounded-xl border border-neutral-200 px-6 py-12 text-center">
           <h3 className="text-xl font-semibold">No matching products</h3>
           <p className="mt-3 text-neutral-600">Try another search or reset your filters.</p>
-          <button type="button" onClick={clearFilters} className="mt-5 rounded-lg bg-neutral-900 px-5 py-3 text-sm font-medium text-white hover:bg-neutral-700">Clear filters</button>
+          <button type="button" onClick={clearFilters} className="mt-5 rounded-lg bg-primary px-5 py-3 text-sm font-medium text-white hover:bg-secondary">Clear filters</button>
           <Link href="/contact" className="mt-4 block text-sm font-medium underline underline-offset-4">Ask us about a product you need</Link>
         </div>
       ) : (
