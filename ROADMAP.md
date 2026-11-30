@@ -31,24 +31,29 @@ Existing accomplishments include the product catalog, quote basket, contact form
 - [x] Replace blue interface accents and tinted backgrounds with a neutral palette; verify desktop/mobile layout, lint and build — Completed. White backgrounds, charcoal controls, neutral borders, and preserved logo.
 - [x] Merge and verify production delivery of the neutral styling — Completed. PR #2 merged and production verified.
 
-### Phase 4: Catalog and product cards — In Progress
+### Phase 4: Catalog and product cards — Completed
 
 - [x] Bring category choices above products and make secondary filters compact and category-aware — Completed.
 - [x] Standardize product cards with direct quote-list actions and explicit package selection — Completed.
-- [x] Verify filtering, quote contents, responsive layout, lint and build; publish a reviewable pull request — Completed. PR #3 is open for review. All 14 tests, scoped lint and production build passed. Browser checks confirmed category resets, pagination, empty results, required package selection, quote contents and mobile layout.
-- [ ] Owner review, merge and authorized production delivery — Planned.
+- [x] Verify filtering, quote contents, responsive layout, lint and build; publish a reviewable pull request — Completed. PR #3 merged. All 14 tests, scoped lint and production build passed. Browser checks confirmed category resets, pagination, empty results, required package selection, quote contents and mobile layout.
+- [x] Owner review, merge and authorized production delivery — Completed. PR #3 merged; production pages verified.
 
-### Phase 5: Policies and business location — In Progress
+### Phase 5: Policies and business location — Completed
 
 - [x] Add privacy, cookie and site-terms pages grounded in current website behavior — Completed.
 - [x] Add business address, square optional Google Map, footer links and form privacy notice — Completed.
 - [x] Verify policy navigation, map behavior, mobile layout, lint and build; update the review request — Completed. All 14 tests, scoped lint and production build passed. Browser checks confirmed policy navigation, map load/unload, square dimensions and mobile fit. Included in PR #3.
-- [ ] Owner confirms business practices and policy wording before authorized production release — Planned.
+- [x] Owner review and production release — Completed. Owner merged PR #3; policies and location verified live.
+
+### Phase 6: Header refinement — In Progress
+
+- [x] Enlarge header branding and add a neutral navigation background; verify desktop and mobile layout — Completed. Scoped lint and production build passed; checked 320px mobile, 1024px tablet and desktop, including menu dismissal.
+- [ ] Owner review, merge and production verification — Planned.
 
 ## Progress Summary
 
-12/14 tasks (86%); phase 5/5; 3 completed phases; 2 phases remaining.
-Estimated remaining development: ~1 session, plus owner review. Catalog improvements are authorized; production release awaits approval.
+15/16 tasks (94%); phase 6/6; 5 completed phases; 1 phase remaining.
+Estimated remaining development: ~1 session, plus owner review. Header refinement is authorized; release awaits owner review.
 
 ## Scope Evolution
 
@@ -65,4 +70,4 @@ Responsive and build verification passed. The owner reviews and merges pull requ
 
 ## Next Milestone
 
-Owner review of PR #3, including the catalog refresh, policies and business location; confirm policy wording and authorize production delivery.
+Review and release the larger header branding and neutral navigation styling.
